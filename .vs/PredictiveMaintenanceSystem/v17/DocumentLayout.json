@@ -3,7 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenancesystem\\mlflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|solutionrelative:mlflowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC004D4-A294-40EA-8305-483E304FC589}|..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenance.api\\controllers\\predictioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenancesystem\\predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|solutionrelative:predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BFC004D4-A294-40EA-8305-483E304FC589}|..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenance.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenancesystem\\predictivemaintenancesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|solutionrelative:predictivemaintenancesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BFC004D4-A294-40EA-8305-483E304FC589}|..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenance.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
@@ -14,9 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenancesystem\\inference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{022DAE34-A6DC-4C91-AB4E-EF2771FCC12D}|PredictiveMaintenanceSystem.csproj|solutionrelative:inference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BFC004D4-A294-40EA-8305-483E304FC589}|..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenance.api\\controllers\\predictioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BFC004D4-A294-40EA-8305-483E304FC589}|..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj|c:\\users\\admin\\source\\repos\\predictivemaintenance.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
@@ -32,7 +44,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 252,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -44,19 +56,83 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MLflowService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\MLflowService.cs",
+              "RelativeDocumentMoniker": "MLflowService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\MLflowService.cs",
+              "RelativeToolTip": "MLflowService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwEcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:41:43.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PredictiveMaintenanceSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\PredictiveMaintenanceSystem.csproj",
+              "RelativeDocumentMoniker": "PredictiveMaintenanceSystem.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\PredictiveMaintenanceSystem.csproj",
+              "RelativeToolTip": "PredictiveMaintenanceSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T14:40:40.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PredictionService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\PredictionService.cs",
+              "RelativeDocumentMoniker": "PredictionService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\PredictionService.cs",
+              "RelativeToolTip": "PredictionService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:35:04.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Program.cs",
+              "RelativeToolTip": "..\\PredictiveMaintenance.API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T15:40:05.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "PredictionController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
+              "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
+              "RelativeToolTip": "..\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:34:45.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Dockerfile",
               "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\Dockerfile",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Dockerfile",
               "RelativeToolTip": "..\\PredictiveMaintenance.API\\Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-09-09T16:44:06.336Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "Inference.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenanceSystem\\Inference.cs",
               "RelativeDocumentMoniker": "Inference.cs",
@@ -68,20 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Program.cs",
-              "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\Program.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Program.cs",
-              "RelativeToolTip": "..\\PredictiveMaintenance.API\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T15:40:05.634Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "PredictiveMaintenance.API.csproj",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj",
               "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.csproj",
@@ -93,19 +156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PredictionController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
-              "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
-              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
-              "RelativeToolTip": "..\\PredictiveMaintenance.API\\Controllers\\PredictionController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAADMAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T15:34:45.498Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "PredictiveMaintenance.API.http",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\PredictiveMaintenance.API.http",
               "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\PredictiveMaintenance.API.http",
@@ -117,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PredictiveMaintenance.API\\appsettings.json",
               "RelativeDocumentMoniker": "..\\PredictiveMaintenance.API\\appsettings.json",

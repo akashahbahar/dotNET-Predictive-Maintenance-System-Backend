@@ -71,3 +71,13 @@ C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\MailKit
 C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\MimeKit.dll
 C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
 C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\web.config
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\appsettings.Development.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\appsettings.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenance.API.deps.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenance.API.runtimeconfig.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenance.API.staticwebassets.endpoints.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenanceSystem.deps.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenanceSystem.runtimeconfig.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\bin\Debug\net8.0\publish\PredictiveMaintenanceSystem.staticwebassets.endpoints.json
+C:\Users\Admin\source\repos\PredictiveMaintenanceSystem\obj\Debug\net8.0\PredictiveMaintenanceSystem.sourcelink.json

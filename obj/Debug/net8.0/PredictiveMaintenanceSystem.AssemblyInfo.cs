@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PredictiveMaintenanceSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d811f42d4eba139029a74cff1b454337da92adfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("PredictiveMaintenanceSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PredictiveMaintenanceSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
